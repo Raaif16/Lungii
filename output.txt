@@ -1,0 +1,9 @@
+## Execution Plan
+
+**Phase 02: content-brand** — 4 plans across 3 waves
+
+| Wave | Plans | What it builds |
+|------|-------|----------------|
+| 1 | 02-01 | React Helmet infrastructure (Complete) |
+| 2 | 02-02 | SEO metadata injection via Helmet |
+| 3 | 02-03, 02-04 | Educational content sections & Footer completion |
